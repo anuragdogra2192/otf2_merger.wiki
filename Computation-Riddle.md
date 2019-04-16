@@ -1,6 +1,6 @@
-### Timestamp transformation
+### Timestamp Transformation
 
-A otf2 trace contains three clock properties:
+An otf2 trace contains three clock properties:
 1) Time resolution – Ticks per seconds.
 2) Global offset – The smallest timestamp among events.
 3) Trace Length – The total time-span between the smallest and greatest timestamp among all event timestamps.
@@ -20,13 +20,15 @@ Modified event timestamp =
 					       + Global offset of trace A
 
 The remaining clock property of the merged trace, the Trace length is the largest trace length among all the traces.
-
-```3) General renaming of IDs and of names (strings)
+<!---
+3) General renaming of IDs and of names (strings)
     • This needs to be documented very clearly.
-	Clearly document how all IDs and timestamps in all the records are transformed.
+	Clearly, document how all IDs and timestamps in all the records are transformed.
     • Put in clear warning what is not supported yet – in the documentation and 
       
-    • in the code (print out warning once when unsupported records are present)*/```
-Warnings:
-	Metrics are not supported currently.
+    • in the code (print out warning once when unsupported records are present)
+-->
+### Warnings
+* Metrics currently not supported
+* GPU threads currently not supported
 	
